@@ -1,0 +1,12 @@
+# 本地数据库密码等私有配置，不要提交
+config.py
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 原来的 SQL Server 备份
+*.bak
+
+# 运行时产生的审批队列文件
+SQLlist.txt
