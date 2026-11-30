@@ -10,3 +10,6 @@ __pycache__/
 
 # 运行时产生的审批队列文件
 SQLlist.txt
+
+# PyCharm 个人配置
+.idea/
