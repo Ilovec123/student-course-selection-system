@@ -30,6 +30,7 @@
 ## 三、环境准备
 
 ```bash
+import os
 pip install pymysql prettytable
 ```
 
